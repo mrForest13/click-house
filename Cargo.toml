@@ -1,0 +1,13 @@
+[package]
+name = "click-house"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+clickhouse = "0.13.3"
+tokio = { version = "1.47.1", features = ["macros", "rt-multi-thread"] }
+serde = { version = "1.0.219", features = ["derive"] }
+
+[dev-dependencies]
+clickhouse = { version = "0.13.3", features = ["test-util"] }
