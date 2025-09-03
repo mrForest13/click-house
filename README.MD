@@ -98,3 +98,5 @@ ClickHouse cannot create tables automatically on the first insert as InfluxDB do
 In the repository, the migrate_data.sh script can be found, which allows data from the trades measurement to be extracted and a CSV file to be prepared, which can then be imported into ClickHouse. It should be noted, however, that while migration is possible, this may not be the best solution for handling large amounts of data.
 
 ## Summarize
+
+It seems that the Influx client can be easily replaced by the ClickHouse client. The same applies to schemas and structures in the code — only minor modifications are needed. However, at this moment, we are not entirely able to answer the question of what ClickHouse does better than TimescaleDB, which requires further research.
