@@ -92,9 +92,9 @@ FROM trades
 ORDER BY order_id, time 
 ```
 
-## How does adding queries / stored procedures etc work for calculating new data dynamically
-
 ## Schema migration, how would this be handled. Would it result in a recompute of previous data?
-ClickHouse cannot create tables automatically on the first insert as InfluxDB does. LS core needs to use a migration script or call CREATE TABLE from the code (Example can be find in main class)
+ClickHouse cannot create tables automatically on the first insert as InfluxDB does. LS core needs to use a migration script or call CREATE TABLE from the code (Example can be find in main class).
+
+In the repository, the migrate_data.sh script can be found, which allows data from the trades measurement to be extracted and a CSV file to be prepared, which can then be imported into ClickHouse. It should be noted, however, that while migration is possible, this may not be the best solution for handling large amounts of data.
 
 ## Summarize
